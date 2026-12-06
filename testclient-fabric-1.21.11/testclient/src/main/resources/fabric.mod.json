@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "testclient",
+  "version": "${version}",
+  "name": "TestClient",
+  "description": "Kendi sunucunda test etmek icin basit client modu.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.testclient.TestClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
